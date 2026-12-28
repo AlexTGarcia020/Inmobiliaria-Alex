@@ -12,6 +12,175 @@
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
 }
 
+
+.ventas-ml-section {
+  width: 100%;
+  padding: 55px 20px;
+  margin-top: 30px;
+}
+
+.ventas-ml-container {
+  max-width: 1150px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 45px;
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.08);
+}
+
+.ventas-ml-content {
+  padding: 45px;
+}
+
+.ventas-ml-tag {
+  display: inline-block;
+  color: #b28a35;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.ventas-ml-content h2 {
+  font-size: 34px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 18px;
+}
+
+.ventas-ml-content p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #666;
+  margin-bottom: 28px;
+}
+
+.ventas-ml-button {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: fit-content;
+  min-width: 280px;
+  padding: 14px 20px;
+  background: #ffe600;
+  color: #222;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.ventas-ml-button:hover {
+  background: #f5d900;
+  color: #222;
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(0, 0, 0, 0.12);
+}
+
+.ventas-ml-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  background: white;
+  border-radius: 50%;
+  font-size: 25px;
+  font-weight: 800;
+  color: #3483fa;
+}
+
+.ventas-ml-button-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.ventas-ml-button-text strong {
+  font-size: 15px;
+}
+
+.ventas-ml-button-text small {
+  font-size: 12px;
+}
+
+.ventas-ml-arrow {
+  font-size: 23px;
+}
+
+.ventas-ml-footer {
+  display: block;
+  margin-top: 15px;
+  font-size: 12px;
+  color: #888;
+}
+
+.ventas-ml-image {
+  height: 100%;
+  min-height: 390px;
+  position: relative;
+}
+
+.ventas-ml-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 390px;
+  object-fit: cover;
+}
+
+.ventas-ml-image-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 25px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.65));
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .ventas-ml-section {
+    padding: 25px 15px;
+  }
+
+  .ventas-ml-container {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .ventas-ml-content {
+    padding: 28px 22px;
+    order: 2;
+  }
+
+  .ventas-ml-image {
+    order: 1;
+    min-height: 220px;
+  }
+
+  .ventas-ml-image img {
+    min-height: 220px;
+    max-height: 260px;
+  }
+
+  .ventas-ml-content h2 {
+    font-size: 27px;
+  }
+
+  .ventas-ml-button {
+    width: 100%;
+    min-width: unset;
+    justify-content: space-between;
+  }
+}
+
+
 .container-cards {
     display: flex;
     flex-wrap: wrap;

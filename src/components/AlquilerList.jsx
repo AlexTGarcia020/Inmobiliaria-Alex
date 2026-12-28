@@ -1,69 +1,69 @@
+
 import React from "react";
-import { Link } from "react-router-dom";
-import '../assets/DetallesAlquier.css';
+import "../assets/DetallesAlquier.css";
+
+const mercadoLibreUrl =
+  "https://listado.mercadolibre.com.uy/inmuebles/_CustId_1335317086";
 
 function AlquilerList() {
-  const alquileres = [
-    {
-      id: 6,
-      nombre: "Alquiler Casa Apartamento A Estrenar En Mendoza Y Linneo A Metros De La Perimetral 102",
-      precio: "$18.000",
-      imagen: "/img/Alquiler-6.jpg",
-    },
-    {
-      id: 7,
-      nombre: "Alquiler Apartamento A Estrenar 2 Dormitorios En Mendoza Y Capitan Tula",
-      precio: "$20.000",
-      imagen: "/img/Alquiler-7.jpg",
-    },
-  ];
-
   return (
-    <>
-      <div className="container-cards mt-5">
-        {alquileres.map((alquiler) => (
-          <div className="container-card-product-all
-          mb-5 mt-2" key={alquiler.id}>
-            <div className="card-product scale-in-right">
-              <div className="img-product-all">
-                <img
-                  className="img-product-all"
-                  src={alquiler.imagen}
-                  alt=""
-                  srcSet=""
-                />
-              </div>
-              <div className="content-product-all">
-                <div className="review-container">
-                  <div className="stars">
-                    <span id="title-reviews" className="ms-2">
-                      {alquiler.nombre}
-                    </span>
-                    <i className="fa fa-star"></i>
-                    <i className="fa fa-star"></i>
-                    <i className="fa fa-star"></i>
-                    <i className="fa fa-star"></i>
-                    <i className="fa fa-star-half"></i>
-                  </div>
-                  <h5 className="price-product-all mt-2">{alquiler.precio}</h5>
-                </div>
-                <h4 className="name-product-all"></h4>
-                <div className="description-all-product">
-                  <p className="product-description"></p>
-                </div>
-                <div className="button-container-product-all">
-                  <div className="w-75 d-flex justify-content-center ms-5 mt-2 mb-3 card-button-product-all">
-                    <Link style={{textDecoration:"none", color:"white"}} to={`/Alquieres/${alquiler.id}`}>
-                    <p className="product-shop-cart">Ver Detalles</p>
-                    </Link>
-                  </div>
-                </div>
-              </div>
-            </div>
+    <section className="alquiler-ml-section">
+      <div className="alquiler-ml-container">
+
+        <div className="alquiler-ml-content">
+          <span className="alquiler-ml-tag">
+            PROPIEDADES EN ALQUILER
+          </span>
+
+          <h2>
+            Encontrá tu próximo lugar
+          </h2>
+
+          <p>
+            Explorá nuestras opciones de alquiler.
+            Conocé casas y apartamentos disponibles
+            y encontrá el espacio ideal para vos.
+          </p>
+
+          <a
+            href={mercadoLibreUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="alquiler-ml-button"
+          >
+            <span className="alquiler-ml-logo">
+              M
+            </span>
+
+            <span className="alquiler-ml-button-text">
+              <strong>Ver alquileres</strong>
+              <small>En Mercado Libre</small>
+            </span>
+
+            <span className="alquiler-ml-arrow">
+              ↗
+            </span>
+          </a>
+
+          <span className="alquiler-ml-footer">
+            <i className="fa fa-external-link-alt"></i>
+            Serás redirigido a Mercado Libre
+          </span>
+        </div>
+
+        <div className="alquiler-ml-image">
+          <img
+            src="/img/Alquiler-6.jpg"
+            alt="Propiedades disponibles en alquiler"
+          />
+
+          <div className="alquiler-ml-image-overlay">
+            <span>Descubrí nuestros alquileres</span>
           </div>
-        ))}
+        </div>
+
       </div>
-    </>
+    </section>
   );
 }
 
