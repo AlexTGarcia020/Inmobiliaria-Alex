@@ -1,7 +1,8 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import "../assets/Ventas.css";
-
+const mercadoLibreUrl =
+  "https://listado.mercadolibre.com.uy/inmuebles/_CustId_1335317086";
 function VentasList() {
   return (
     <section className="ventas-ml-section">
