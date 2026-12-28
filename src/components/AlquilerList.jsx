@@ -7,58 +7,57 @@ const mercadoLibreUrl =
 
 function AlquilerList() {
   return (
-    <section className="alquiler-ml-section">
-      <div className="alquiler-ml-container">
+    <section className="ventas-ml-section">
+      <div className="ventas-ml-container">
 
-        <div className="alquiler-ml-content">
-          <span className="alquiler-ml-tag">
-            PROPIEDADES EN ALQUILER
-          </span>
+        <div className="ventas-ml-content">
+          <span className="ventas-ml-tag">
+            PROPIEDADES EN ALQUILER          </span>
 
           <h2>
-            Encontrá tu próximo lugar
+            Encontrá tu próximo hogar
           </h2>
 
           <p>
-            Explorá nuestras opciones de alquiler.
-            Conocé casas y apartamentos disponibles
-            y encontrá el espacio ideal para vos.
+            Conocé todas nuestras propiedades disponibles.
+            Explorá casas, apartamentos y oportunidades
+            inmobiliarias en nuestro catálogo de Mercado Libre.
           </p>
 
           <a
             href={mercadoLibreUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="alquiler-ml-button"
+            className="ventas-ml-button"
           >
-            <span className="alquiler-ml-logo">
+            <span className="ventas-ml-logo">
               M
             </span>
 
-            <span className="alquiler-ml-button-text">
-              <strong>Ver alquileres</strong>
+            <span className="ventas-ml-button-text">
+              <strong>Ver propiedades</strong>
               <small>En Mercado Libre</small>
             </span>
 
-            <span className="alquiler-ml-arrow">
+            <span className="ventas-ml-arrow">
               ↗
             </span>
           </a>
 
-          <span className="alquiler-ml-footer">
+          <span className="ventas-ml-footer">
             <i className="fa fa-external-link-alt"></i>
             Serás redirigido a Mercado Libre
           </span>
         </div>
 
-        <div className="alquiler-ml-image">
+        <div className="ventas-ml-image">
           <img
-            src="/img/Alquiler-6.jpg"
-            alt="Propiedades disponibles en alquiler"
+            src="/img/Casa-4-1.jpg"
+            alt="Propiedades disponibles"
           />
 
-          <div className="alquiler-ml-image-overlay">
-            <span>Descubrí nuestros alquileres</span>
+          <div className="ventas-ml-image-overlay">
+            <span>Descubrí nuestras propiedades</span>
           </div>
         </div>
 
