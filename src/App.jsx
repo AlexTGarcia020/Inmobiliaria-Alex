@@ -24,13 +24,13 @@ function App() {
            <Link style={{textDecoration:"none"}} to="/Ventas">
              <div className="seal scale-in-center">
                <img className='seal-img-home' src="/img/Home.png" alt="home.icono" />
-                 <span className='fs-3'>Ventas</span>
+                 <span className='fs-3'>Ventas Casas</span>
              </div>
             </Link>
             <Link style={{color:"green",textDecoration:"none"}} to="/Alquileres">
               <div className="seal ms-2 scale-in-center">
                 <img className='seal-img-home' src="/img/renta.png" alt="rent.icono" />
-                    <span className='fs-3'>Alquileres</span>
+                    <span className='fs-3'>Alquileres Casas</span>
               </div>
              </Link>
            </div>
